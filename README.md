@@ -1,1 +1,0 @@
-# naalmeclis-deneme
