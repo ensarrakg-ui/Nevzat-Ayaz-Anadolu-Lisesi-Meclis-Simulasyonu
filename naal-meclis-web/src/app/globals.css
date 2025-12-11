@@ -60,6 +60,11 @@ body.light-mode {
   background: linear-gradient(180deg, #e0f2e3 0%, #c5e6d0 100%);
 }
 
+body.light-mode::before {
+  filter: invert(1);
+  opacity: 0.08;
+}
+
 body.light-mode .hero {
   background: linear-gradient(135deg, #e0f2e3 0%, #c5e6d0 100%);
 }
