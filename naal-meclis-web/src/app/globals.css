@@ -61,7 +61,7 @@ body.light-mode {
 }
 
 body.light-mode .hero {
-  background: linear-gradient(135deg, #81c784 0%, #66bb6a 100%);
+  background: linear-gradient(135deg, #e0f2e3 0%, #c5e6d0 100%);
 }
 
 body.light-mode .hero::after {
