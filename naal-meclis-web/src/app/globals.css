@@ -50,14 +50,14 @@ body::before {
 }
 
 body.light-mode {
-  --bg-dark: #e0f2e3;
-  --bg-dark-green: #c5e6d0;
+  --bg-dark: #fafdfb;
+  --bg-dark-green: #e8f5e9;
   --text-light: #1b5e20;
   --text-silver: #2e7d32;
-  --card-bg: rgba(255, 255, 255, 0.85);
-  --shadow: rgba(27, 94, 32, 0.15);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --shadow: rgba(27, 94, 32, 0.1);
   --accent-neon: #1b5e20;
-  background: linear-gradient(180deg, #e0f2e3 0%, #c5e6d0 100%);
+  background: linear-gradient(180deg, #fafdfb 0%, #e8f5e9 100%);
 }
 
 body.light-mode::before {
@@ -66,7 +66,7 @@ body.light-mode::before {
 }
 
 body.light-mode .hero {
-  background: linear-gradient(135deg, #e0f2e3 0%, #c5e6d0 100%);
+  background: transparent;
 }
 
 body.light-mode .hero::after {
